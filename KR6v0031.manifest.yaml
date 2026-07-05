@@ -16,11 +16,11 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 0, filename: KR6v0031_000.yaml, hash: 'sha256:56ec436c55a61e177987eb0a235d4fcf21e09f39f732fb6fb0ebcfe71ba19d8e'}
-  - {seq: 1, filename: KR6v0031_001.yaml, hash: 'sha256:e216e369c7af8037c936a4d3b07d68e70addf1ad2b74a8e6149e8335b16dff20'}
+  - {seq: 0, filename: KR6v0031_000.yaml, hash: 'sha256:210a243fb2e8f2c25554bb5dcd52e3341aab917fcc6f10df09a17d1e812663ae'}
+  - {seq: 1, filename: KR6v0031_001.yaml, hash: 'sha256:a1454148f650e5f231e7cd5bd1b3289a3b591e4386803f76d6fce98fe9905943'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6v0031_000.markers.yaml, hash: 'sha256:3816bb29643e5837485f42d46c07898a382a2b2751a6ca88117bd5ecf1a44e8b'}
-  - {seq: 1, role: markers, filename: assets/KR6v0031_001.markers.yaml, hash: 'sha256:a799a95a90a415ce20e575e8240c63c0e8c4e902cd01931306d05e55e3f2bdef'}
+  - {seq: 0, role: markers, filename: assets/KR6v0031_000.markers.yaml, hash: 'sha256:ef12fb91b6b454dc1fbacc9d3fa6077b58b4f1450af1cf5c37cebed60a0bec57'}
+  - {seq: 1, role: markers, filename: assets/KR6v0031_001.markers.yaml, hash: 'sha256:18f7b0737402823502c59f00a0e7275724bafd01066ea94edd097b2660fed9df'}
 table_of_contents:
 - ref:
     seq: 0
@@ -52,9 +52,6 @@ table_of_contents:
   label: 大乘起世論
   type: juan
   level: 1
-hash: sha256:d8c08fafbc9193d843ac1704b4883d1a4c54549765e0881940edde98d1a17b15
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:75cb6dc3666daeb028021a3b4ccff89aeb4e6ae51cba8a34497f75ae94543a8e
 editions:
 - short: ZW
