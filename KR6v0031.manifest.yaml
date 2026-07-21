@@ -16,17 +16,17 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 0, filename: KR6v0031_000.yaml, hash: 'sha256:56ec436c55a61e177987eb0a235d4fcf21e09f39f732fb6fb0ebcfe71ba19d8e'}
+  - {seq: 0, filename: KR6v0031_000.yaml, hash: 'sha256:de899cfb46a032e841b9f07283575ef63e4636bb5b5e6d87bc3ddd998b76cf77'}
   - {seq: 1, filename: KR6v0031_001.yaml, hash: 'sha256:ffd0ed803a03d8ee9283f4cee2caee3b7ce17eae435a2b667263fad64dc722e9'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6v0031_000.markers.yaml, hash: 'sha256:d84f3609782706fd8a2c9eb2d6b2d5796b1248847cd5210fe645917910c6ac47'}
+  - {seq: 0, role: markers, filename: assets/KR6v0031_000.markers.yaml, hash: 'sha256:063c8797758b96e0a9a429310d60c2ee816bd791ab3258938be3c990164d503f'}
   - {seq: 1, role: markers, filename: assets/KR6v0031_001.markers.yaml, hash: 'sha256:1ee83798837d44a5dfb38a0ca0db8e3cdfc586e390aaeac74d60034533cb9979'}
 table_of_contents:
 - ref:
     seq: 0
     marker_id: KR6v0031_ZW_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 題解
@@ -36,7 +36,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0031_ZW_000-mulu-2
     span:
-    - front
+    - body
     - 402
     - 402
   label: 錄文
@@ -52,7 +52,7 @@ table_of_contents:
   label: 大乘起世論
   type: juan
   level: 1
-hash: sha256:3ef9dec7d30cf4576ee24b2ca4b88b00d81b239596b826cee948285ae3a34e44
+hash: sha256:2fda6b16eed1bd5439183641634b663146448efae6173f44fb5f015b386ac1fe
 editions:
 - short: ZW
 mappings:

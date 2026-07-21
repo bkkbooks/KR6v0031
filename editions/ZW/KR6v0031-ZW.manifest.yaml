@@ -19,17 +19,17 @@ metadata:
     short: ZW
 assets:
   parts:
-  - {seq: 0, filename: KR6v0031_000-ZW.yaml, hash: 'sha256:210a243fb2e8f2c25554bb5dcd52e3341aab917fcc6f10df09a17d1e812663ae'}
+  - {seq: 0, filename: KR6v0031_000-ZW.yaml, hash: 'sha256:924f518a848b580ba64dabb3843b2f5511068696a4844d3ba1b6c60cf791157d'}
   - {seq: 1, filename: KR6v0031_001-ZW.yaml, hash: 'sha256:a1454148f650e5f231e7cd5bd1b3289a3b591e4386803f76d6fce98fe9905943'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6v0031_000-ZW.markers.yaml, hash: 'sha256:0a0d37314b3f1b8be74e13f416ff4c03f861e6bcace80fd1ac7a2cafc9c53ca9'}
+  - {seq: 0, role: markers, filename: assets/KR6v0031_000-ZW.markers.yaml, hash: 'sha256:dbba58f1a595a737f344ea5cc46812b41b4ec45076c57c3ed59498b137073607'}
   - {seq: 1, role: markers, filename: assets/KR6v0031_001-ZW.markers.yaml, hash: 'sha256:97284ecd50381d1d4b6ac1fe305a470bf6c83e24d60d6a6a061f7ca4ded4bcbd'}
 table_of_contents:
 - ref:
     seq: 0
     marker_id: KR6v0031_ZW_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 題解
@@ -39,7 +39,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0031_ZW_000-mulu-2
     span:
-    - front
+    - body
     - 402
     - 402
   label: 錄文
@@ -55,4 +55,4 @@ table_of_contents:
   label: 大乘起世論
   type: juan
   level: 1
-hash: sha256:4b96b5a62f927da9e7590145798e514447dfe59ad460cbc70d9b1cc913b56a64
+hash: sha256:c39c76700817ef884ed0567cec900fa733daf0553261c487bef763beec52c1a3
